@@ -1,0 +1,45 @@
+{
+    "College_Details": {
+        "college": "MRTC",
+        "course": "CSE",
+        "semester": "II-II",
+        "subject": "Python"
+    },
+    "Student_Results": [
+        {
+            "Roll_No": "101",
+            "Name": "Bhavana",
+            "Total": 255,
+            "Average": 85.0,
+            "Grade": "B"
+        },
+        {
+            "Roll_No": "102",
+            "Name": "Keerthana",
+            "Total": 248,
+            "Average": 82.66666666666667,
+            "Grade": "B"
+        },
+        {
+            "Roll_No": "103",
+            "Name": "Tejaswi",
+            "Total": 276,
+            "Average": 92.0,
+            "Grade": "A"
+        },
+        {
+            "Roll_No": "104",
+            "Name": "Vedha",
+            "Total": 233,
+            "Average": 77.66666666666667,
+            "Grade": "C"
+        },
+        {
+            "Roll_No": "105",
+            "Name": "Ashwith",
+            "Total": 263,
+            "Average": 87.66666666666667,
+            "Grade": "B"
+        }
+    ]
+}
